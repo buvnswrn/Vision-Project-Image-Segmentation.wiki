@@ -6,6 +6,6 @@ and completing this task will give a good idea of how to proceed for the next ta
 ***
 
 ## To Do
-* Follow the instructions in the notebook, complete the code, and run it.
-* Each part has a particular amount of points.
-* Update your repository with the completed notebook.
+- [ ] Follow the instructions in the notebook, complete the code, and run it.
+- [ ] Each part has a particular amount of points.
+- [ ] Update your repository with the completed notebook.
